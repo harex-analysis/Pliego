@@ -24,6 +24,6 @@
     "playwright-core": "1.65.1"
   },
   "dependencies": {
-    "image-size": "2.1.0"
+    "image-size": "2.3.0"
   }
 }
